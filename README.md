@@ -11,7 +11,7 @@
 
 <!-- Profile Views -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=otsuki1153&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=henriqueMN1153&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
 <h2>Sobre Mim | About Me</h2>
@@ -156,14 +156,14 @@ working with troubleshooting, user support and infrastructure.
 <h2>Estatísticas do GitHub | GitHub Statistics</h2>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=otsuki1153&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Estatísticas do GitHub"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=otsuki1153&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=henriqueMN1153&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Estatísticas do GitHub"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=henriqueMN1153&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas"/>
 </p>
 
 <!-- GitHub Streak -->
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=otsuki1153&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=henriqueMN1153&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
@@ -174,7 +174,7 @@ working with troubleshooting, user support and infrastructure.
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=otsuki1153&theme=tokyonight&no-frame=true&row=1&column=6"
+    src="https://github-profile-trophy.vercel.app/?username=henriqueMN1153&theme=tokyonight&no-frame=true&row=1&column=6"
     width="100%"
     alt="GitHub Profile Trophy"
   />
@@ -186,7 +186,7 @@ working with troubleshooting, user support and infrastructure.
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=otsuki1153&theme=tokyo-night&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=henriqueMN1153&theme=tokyo-night&hide_border=true"
     width="100%"
     alt="GitHub Activity Graph"
   />
@@ -198,7 +198,7 @@ working with troubleshooting, user support and infrastructure.
 
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/2563eb/otsuki1153"
+    src="https://ghchart.rshah.org/2563eb/henriqueMN1153"
     alt="GitHub Contribution Graph"
     width="100%"
   />
